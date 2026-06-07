@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "wc-trophy-2026",
+      "description": "Professional photograph of the FIFA World Cup trophy centered on a football pitch under cinematic stadium lights, 16:9 composition, ultra-sharp details",
+      "imageUrl": "https://i.pinimg.com/736x/4e/9c/84/4e9c84497d9be5b68d6a87b11bc948c5.jpg",
+      "imageHint": "worldcup trophy"
+    },
+    {
+      "id": "football-hero-bg",
+      "description": "Cinematic panoramic view of a modern football stadium at night with bright floodlights, green pitch, and a vibrant atmosphere, 16:9 composition",
+      "imageUrl": "https://i.pinimg.com/736x/4e/9c/84/4e9c84497d9be5b68d6a87b11bc948c5.jpg",
+      "imageHint": "football stadium"
+    },
+    {
+      "id": "wc-celebration-bg",
+      "description": "Explosive golden celebration atmosphere with World Cup trophy silhouette",
+      "imageUrl": "https://picsum.photos/seed/wc-celebration-2026/1200/800",
+      "imageHint": "football celebration"
+    },
+    {
+      "id": "stadium-azteca",
+      "description": "Estadio Azteca, Mexico City - The Opening Match Venue",
+      "imageUrl": "https://picsum.photos/seed/azteca-stadium-exterior/1200/800",
+      "imageHint": "stadium exterior"
+    },
+    {
+      "id": "sofi-stadium",
+      "description": "SoFi Stadium, Los Angeles - Modern Marvel",
+      "imageUrl": "https://picsum.photos/seed/sofi-stadium-la/1200/800",
+      "imageHint": "modern stadium"
+    },
+    {
+      "id": "bmo-field",
+      "description": "BMO Field, Toronto - Canada's Home Ground",
+      "imageUrl": "https://picsum.photos/seed/bmo-field-toronto/1200/800",
+      "imageHint": "soccer field"
+    },
+    {
+      "id": "metlife-stadium",
+      "description": "MetLife Stadium, New York/New Jersey - Final Venue",
+      "imageUrl": "https://picsum.photos/seed/metlife-stadium-final/1200/800",
+      "imageHint": "large stadium"
+    },
+    {
+      "id": "nrg-stadium",
+      "description": "NRG Stadium, Houston",
+      "imageUrl": "https://picsum.photos/seed/nrg-stadium-houston/1200/800",
+      "imageHint": "stadium aerial"
+    },
+    {
+      "id": "bc-place",
+      "description": "BC Place, Vancouver",
+      "imageUrl": "https://picsum.photos/seed/bc-place-vancouver/1200/800",
+      "imageHint": "stadium interior"
+    },
+    {
+      "id": "levis-stadium",
+      "description": "Levi's Stadium, Santa Clara",
+      "imageUrl": "https://picsum.photos/seed/levis-stadium-cali/1200/800",
+      "imageHint": "american stadium"
+    },
+    {
+      "id": "crowd-celebration",
+      "description": "Fans celebrating a goal in the stands",
+      "imageUrl": "https://picsum.photos/seed/football-fans-roar/1200/600",
+      "imageHint": "football fans"
+    },
+    {
+      "id": "match-action",
+      "description": "Intense match action on the pitch",
+      "imageUrl": "https://picsum.photos/seed/soccer-pro-action/1200/800",
+      "imageHint": "soccer action"
+    }
+  ]
+}
